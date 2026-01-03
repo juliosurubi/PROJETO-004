@@ -1,0 +1,23 @@
+body {
+    background-color: #fffaf0; /* cor de fundo */
+    color: #2a2a2a;            /* cor do texto */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #264653; /* cabeçalho/rodapé */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+a {
+    color: #e76f51;            /* links/destaques */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

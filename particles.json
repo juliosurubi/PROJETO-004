@@ -1,0 +1,9 @@
+{
+  "particles": {
+    "number": { "value": 80 },
+    "size": { "value": 3 },
+    "color": { "value": "#00ffff" },
+    "line_linked": { "enable": true, "color": "#00ffff" },
+    "move": { "enable": true, "speed": 2 }
+  }
+}
